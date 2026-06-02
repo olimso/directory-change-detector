@@ -1,0 +1,33 @@
+# --- Claude / agent / planning files ---
+CLAUDE.md
+**/CLAUDE.md
+AGENTS.md
+**/AGENTS.md
+PLAN.md
+**/PLAN.md
+.claude/
+**/.claude/
+
+# --- Backend: .NET ---
+bin/
+obj/
+*.user
+# Runtime snapshot storage
+snapshots/
+backend/snapshots/
+
+# --- Frontend: Next.js / Node ---
+node_modules/
+.next/
+out/
+build/
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- OS / editor ---
+.DS_Store
+*.swp
+.vscode/
+.idea/
